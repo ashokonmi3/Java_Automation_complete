@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-01T14:50:59 IST" name="Suite" finished-at="2026-07-01T14:51:59 IST" duration-ms="60120">
+    <groups>
+    </groups>
+    <test started-at="2026-07-01T14:50:59 IST" name="Test" finished-at="2026-07-01T14:51:59 IST" duration-ms="60120">
+      <class name="javaautomation_03_testng.TNG_11_ParallelExecution_01">
+        <test-method is-config="true" signature="beforeClass()[pri:0, instance:javaautomation_03_testng.TNG_11_ParallelExecution_01@33d512c1]" started-at="2026-07-01T14:50:59 IST" name="beforeClass" finished-at="2026-07-01T14:50:59 IST" duration-ms="31" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClass -->
+        <test-method signature="testCase1()[pri:0, instance:javaautomation_03_testng.TNG_11_ParallelExecution_01@33d512c1]" started-at="2026-07-01T14:50:59 IST" name="testCase1" finished-at="2026-07-01T14:51:19 IST" duration-ms="20017" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase1 -->
+        <test-method signature="testCase2()[pri:0, instance:javaautomation_03_testng.TNG_11_ParallelExecution_01@33d512c1]" started-at="2026-07-01T14:51:19 IST" name="testCase2" finished-at="2026-07-01T14:51:39 IST" duration-ms="20014" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase2 -->
+        <test-method signature="testCase3()[pri:0, instance:javaautomation_03_testng.TNG_11_ParallelExecution_01@33d512c1]" started-at="2026-07-01T14:51:39 IST" name="testCase3" finished-at="2026-07-01T14:51:59 IST" duration-ms="20018" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase3 -->
+        <test-method is-config="true" signature="afterClass()[pri:0, instance:javaautomation_03_testng.TNG_11_ParallelExecution_01@33d512c1]" started-at="2026-07-01T14:51:59 IST" name="afterClass" finished-at="2026-07-01T14:51:59 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClass -->
+      </class> <!-- javaautomation_03_testng.TNG_11_ParallelExecution_01 -->
+      <class name="javaautomation_03_testng.TNG_11_ParallelExecution_02">
+        <test-method signature="testCase4()[pri:0, instance:javaautomation_03_testng.TNG_11_ParallelExecution_02@30c15d8b]" started-at="2026-07-01T14:50:59 IST" name="testCase4" finished-at="2026-07-01T14:51:19 IST" duration-ms="20023" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase4 -->
+        <test-method signature="testCase5()[pri:0, instance:javaautomation_03_testng.TNG_11_ParallelExecution_02@30c15d8b]" started-at="2026-07-01T14:51:19 IST" name="testCase5" finished-at="2026-07-01T14:51:39 IST" duration-ms="20018" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase5 -->
+        <test-method signature="testCase6()[pri:0, instance:javaautomation_03_testng.TNG_11_ParallelExecution_02@30c15d8b]" started-at="2026-07-01T14:51:39 IST" name="testCase6" finished-at="2026-07-01T14:51:49 IST" duration-ms="10016" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase6 -->
+      </class> <!-- javaautomation_03_testng.TNG_11_ParallelExecution_02 -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
