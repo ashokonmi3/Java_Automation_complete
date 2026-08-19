@@ -18,16 +18,26 @@ public class TNG_12_Crossbrowser {
 	@BeforeTest
 	@Parameters("browser")
 	public void setup(String browser) throws Exception {
+
+		System.out.println("Browser received: " + browser);
+
 		switch (browser.toLowerCase()) {
+
 		case "firefox":
+			System.out.println("Launching Firefox...");
 			driver = new FirefoxDriver();
 			break;
+
 		case "chrome":
+			System.out.println("Launching Chrome...");
 			driver = new ChromeDriver();
 			break;
+
 		case "edge":
+			System.out.println("Launching Edge...");
 			driver = new EdgeDriver();
 			break;
+
 		default:
 			throw new Exception("Invalid browser: " + browser);
 		}

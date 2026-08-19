@@ -1,5 +1,10 @@
 package javaautomation_02_selenium;
 
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+
 //public class SEL_05_handleImage {
 //
 //	public static void main(String[] args) throws InterruptedException {
@@ -20,24 +25,24 @@ package javaautomation_02_selenium;
 //}
 
 // ================
-//public class SEL_05_handleImage {
-//	//
-//	public static void main(String[] args) throws InterruptedException {
-//		WebDriver driver = new ChromeDriver();
-//		// Image Button (Submits)
-//		driver.get("http://newtours.demoaut.com/"); // site not working need to be fixed
-//		Thread.sleep(3000);
-//		WebElement element1 = driver.findElement(By.name("login"));
-//		String src = element1.getAttribute("src");
-//		System.out.println(src);
-//		Thread.sleep(3000);
-//		element1.click();
-//		Thread.sleep(3000);
-//		driver.quit();
-//
-//	}
-//
-//}
+public class SEL_05_handleImage {
+	//
+	public static void main(String[] args) throws InterruptedException {
+		WebDriver driver = new ChromeDriver();
+		// Image Button (Submits)
+		driver.get("http://newtours.demoaut.com/"); // site not working need to be fixed
+		Thread.sleep(3000);
+		WebElement element1 = driver.findElement(By.name("login"));
+		String src = element1.getAttribute("src");
+		System.out.println(src);
+		Thread.sleep(3000);
+		element1.click();
+		Thread.sleep(3000);
+		driver.quit();
+
+	}
+
+}
 // =====================
 // // image as a link to be corrected
 // -------------------------

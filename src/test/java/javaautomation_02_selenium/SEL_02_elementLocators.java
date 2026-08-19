@@ -66,7 +66,7 @@ import org.openqa.selenium.chrome.ChromeDriver;
 // -- Edit box <input>
 //SEL_01_WebDriverDemoWebsite.html
 // ==============================
-
+//
 //public class SEL_02_elementLocators {
 //	public static void main(String[] args) throws InterruptedException {
 //		// WebDriver driver = new FirefoxDriver();
@@ -123,7 +123,7 @@ import org.openqa.selenium.chrome.ChromeDriver;
 //
 //		driver.findElement(By.partialLinkText("Gm")).click();
 //		Thread.sleep(3000);
-//		driver.close();
+//		driver.quit();
 //	}
 //}
 
@@ -132,13 +132,13 @@ import org.openqa.selenium.chrome.ChromeDriver;
 //
 //	public static void main(String[] args) throws InterruptedException {
 //		WebDriver driver = new ChromeDriver();
-//		driver.get("https://www.rediff.com/");
+//		driver.get("https://www.rediff.com/search/latest%20news");
 //		driver.manage().window().maximize();
 //		Thread.sleep(5000);
 //
 //		driver.findElement(By.className("txt_srchquery")).sendKeys("Reliance");
 //		Thread.sleep(3000);
-//		driver.close();
+//		driver.quit();
 //	}
 //}
 
@@ -168,7 +168,7 @@ import org.openqa.selenium.chrome.ChromeDriver;
 //	}
 //}
 // ====================
-//
+
 public class SEL_02_elementLocators {
 
 	public static void main(String[] args) throws InterruptedException {

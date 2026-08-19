@@ -1,6 +1,10 @@
 package javaautomation_02_selenium;
 
-// public class EditBox
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+
 // Type in edit box--
 // sendKeys()
 // clear
@@ -27,7 +31,7 @@ package javaautomation_02_selenium;
 //	}
 //}
 // =============================
-//
+
 //public class SEL_03_EditBox {
 //	public static void main(String[] args) throws InterruptedException {
 //		WebDriver driver = new ChromeDriver();
@@ -73,27 +77,27 @@ package javaautomation_02_selenium;
 //}
 
 // ==============
-//
-//public class SEL_03_EditBox {
-//	public static void main(String[] args) throws InterruptedException {
-//		WebDriver driver = new ChromeDriver();
-//
-//		try {
-//			driver.get("https://ashokonmi3.github.io/Selenium.Pages/disabledEditBox.html");
-//			Thread.sleep(5000);
-//
-//			WebElement username = driver.findElement(By.name("lname"));
-//			// username.sendKeys("admin"); // Entering values in edit box
-//			Thread.sleep(5000);
-//
-//			System.out.println("isDisplayed: " + username.isDisplayed()); // Return the
-//			// displayed status
-//			System.out.println("isEnabled: " + username.isEnabled()); // Return the
-//			// enabled status
-//
-//			Thread.sleep(5000);
-//		} finally {
-//			driver.quit();
-//		}
-//	}
-//}
+
+public class SEL_03_EditBox {
+	public static void main(String[] args) throws InterruptedException {
+		WebDriver driver = new ChromeDriver();
+
+		try {
+			driver.get("https://ashokonmi3.github.io/Selenium.Pages/disabledEditBox.html");
+			Thread.sleep(5000);
+
+			WebElement username = driver.findElement(By.name("lname"));
+			// username.sendKeys("admin"); // Entering values in edit box
+			Thread.sleep(5000);
+
+			System.out.println("isDisplayed: " + username.isDisplayed()); // Return the
+			// displayed status
+			System.out.println("isEnabled: " + username.isEnabled()); // Return the
+			// enabled status
+
+			Thread.sleep(5000);
+		} finally {
+			driver.quit();
+		}
+	}
+}

@@ -26,13 +26,13 @@ import org.testng.asserts.SoftAssert;
 // this method gives option to the user to compare two items, if the comparison
 // results in true then this Assert statement is passed otherwise fails the
 // statement.
-
+//
 //public class TNG_01_Assert {
 //	@Test
 //	public void testAssertTrue() {
 //		Assert.assertTrue(2 > 1); // import org.testng.Assert;
 //		System.out.println("compare 2 is greated than 1");
-//		// Assert.assertTrue("selenium".equals("selenium"));
+//		Assert.assertTrue("selenium".equals("selenium"));
 //		System.out.println("compared two not equal string ");
 //	}
 //}
@@ -48,7 +48,7 @@ import org.testng.asserts.SoftAssert;
 //	}
 //}
 // =======================
-//
+
 //public class TNG_01_Assert {
 //	@Test
 //	public void testAssertFalse() {
