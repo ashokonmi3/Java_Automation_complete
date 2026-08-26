@@ -2,15 +2,15 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-08-19T12:27:38 IST" name="Default suite" finished-at="2026-08-19T12:27:42 IST" duration-ms="4381">
+  <suite started-at="2026-08-26T11:29:39 IST" name="Default suite" finished-at="2026-08-26T11:29:48 IST" duration-ms="9319">
     <groups>
     </groups>
-    <test started-at="2026-08-19T12:27:38 IST" name="Default test" finished-at="2026-08-19T12:27:42 IST" duration-ms="4381">
+    <test started-at="2026-08-26T11:29:39 IST" name="Default test" finished-at="2026-08-26T11:29:48 IST" duration-ms="9319">
       <class name="javaautomation_07_restassured.RestAssured_All_Examples">
-        <test-method signature="example01_firstGetRequest()[pri:0, instance:javaautomation_07_restassured.RestAssured_All_Examples@6302bbb1]" started-at="2026-08-19T12:27:38 IST" name="example01_firstGetRequest" finished-at="2026-08-19T12:27:42 IST" duration-ms="4283" status="PASS">
+        <test-method signature="testCookiesInResponse()[pri:0, instance:javaautomation_07_restassured.RestAssured_All_Examples@2a65fe7c]" started-at="2026-08-26T11:29:39 IST" name="testCookiesInResponse" finished-at="2026-08-26T11:29:48 IST" duration-ms="9043" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- example01_firstGetRequest -->
+        </test-method> <!-- testCookiesInResponse -->
       </class> <!-- javaautomation_07_restassured.RestAssured_All_Examples -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->

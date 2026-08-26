@@ -3,12 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="javaautomation_03_testng.TNG_13_ListenerTestCases">
+      <class name="javaautomation_07_restassured.RestAssured_All_Examples">
         <methods>
-          <include name="testSkipped"/>
-          <include name="testToFail"/>
+          <include name="userCRUDChaining"/>
         </methods>
-      </class> <!-- javaautomation_03_testng.TNG_13_ListenerTestCases -->
+      </class> <!-- javaautomation_07_restassured.RestAssured_All_Examples -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

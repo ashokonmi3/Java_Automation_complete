@@ -1,0 +1,2 @@
+This is Test File 2.
+This file is used for REST Assured file upload testing.

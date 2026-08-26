@@ -1,11 +1,29 @@
 package javaautomation_07_restassured;
 
 import static io.restassured.RestAssured.given;
+import static org.hamcrest.Matchers.equalTo;
+import static org.hamcrest.Matchers.notNullValue;
+
+import java.io.File;
+import java.util.Map;
 
 import org.testng.annotations.Test;
 
+import io.restassured.http.Cookie;
+import io.restassured.response.Response;
+
+//import io.restassured.http.Cookie;
+//import io.restassured.response.Response;
+//import static io.restassured.RestAssured.*;
+//import static org.hamcrest.Matchers.*;
+//
+//import java.util.Map;
 //import org.testng.annotations.Test;
+//import static org.hamcrest.Matchers.equalTo;
+//import io.restassured.response.Response;
 //import static io.restassured.RestAssured.given;
+//import static org.hamcrest.Matchers.*;
+
 public class RestAssured_All_Examples {
 
 	/*
@@ -65,16 +83,16 @@ public class RestAssured_All_Examples {
 	 * 200 OK
 	 * 
 	 */
-
-	@Test
-	public void example01_firstGetRequest() {
-
-		given().header("x-api-key", API_KEY)
-
-				.when().get("https://reqres.in/api/users?page=2")
-
-				.then().statusCode(200);
-	}
+//
+//	@Test
+//	public void example01_firstGetRequest() {
+//
+//		given().header("x-api-key", API_KEY)
+//
+//				.when().get("https://reqres.in/api/users?page=2")
+//
+//				.then().statusCode(200);
+//	}
 
 	/*
 	 * ===================================================== EXAMPLE 2: REQUEST AND
@@ -149,7 +167,7 @@ public class RestAssured_All_Examples {
 	 * This is cleaner and easier to maintain.
 	 * 
 	 */
-//
+
 //	@Test
 //	public void example03_queryParameter() {
 //
@@ -322,7 +340,7 @@ public class RestAssured_All_Examples {
 	 * 
 	 */
 //	import static org.hamcrest.Matchers.*;
-////
+
 //	@Test
 //	public void example07_headerValidation() {
 //
@@ -330,7 +348,8 @@ public class RestAssured_All_Examples {
 //
 //				.when().get("https://reqres.in/api/users/2")
 //
-//				.then().statusCode(200).header("Content-Type", containsString("application/json"));////import static org.hamcrest.Matchers.*;
+//				.then().statusCode(200).header("Content-Type", containsString("application/json"));//// import static
+//																									//// org.hamcrest.Matchers.*;
 //
 //	}
 	/*
@@ -375,12 +394,7 @@ public class RestAssured_All_Examples {
 //	@Test
 //	public void example08_postRequest() {
 //
-//		String requestBody = """
-//				{
-//				"name": "Ashok",
-//				"job": "Trainer"
-//				}
-//				""";
+//		String requestBody = "{\"name\":\"Ashok\",\"job\":\"Trainer\"}";
 //
 //		given().header("x-api-key", API_KEY).header("Content-Type", "application/json").body(requestBody)
 //
@@ -427,12 +441,7 @@ public class RestAssured_All_Examples {
 //	@Test
 //	public void example09_putRequest() {
 //
-//		String requestBody = """
-//				{
-//				"name": "Ashok",
-//				"job": "Automation Manager"
-//				}
-//				""";
+//		String requestBody = "{\"name\":\"Ashok\",\"job\":\"Automation Manager\"}";
 //
 //		given().header("x-api-key", API_KEY).header("Content-Type", "application/json").body(requestBody)
 //
@@ -478,27 +487,16 @@ public class RestAssured_All_Examples {
 	 * 
 	 */
 
-	// @Test
-	// public void example10_patchRequest() {
-	//
-	// String requestBody = """
-	// {
-	// "job": "Senior Trainer"
-	// }
-	// """;
-	//
-	// given()
-	// .header("x-api-key", API_KEY)
-	// .header("Content-Type", "application/json")
-	// .body(requestBody)
-	//
-	// .when()
-	// .patch("https://reqres.in/api/users/2")
-	//
-	// .then()
-	// .statusCode(200)
-	// .log().all();
-	// }
+//	@Test
+//	public void example10_patchRequest() {
+//		String requestBody = "{\"job\":\"Senior Trainer\"}";
+//
+//		given().header("x-api-key", API_KEY).header("Content-Type", "application/json").body(requestBody)
+//
+//				.when().patch("https://reqres.in/api/users/2")
+//
+//				.then().statusCode(200).log().all();
+//	}
 
 	/*
 	 * ===================================================== EXAMPLE 11: DELETE
@@ -527,19 +525,15 @@ public class RestAssured_All_Examples {
 	 * 
 	 */
 
-	// @Test
-	// public void example11_deleteRequest() {
-	//
-	// given()
-	// .header("x-api-key", API_KEY)
-	//
-	// .when()
-	// .delete("https://reqres.in/api/users/2")
-	//
-	// .then()
-	// .statusCode(204)
-	// .log().all();
-	// }
+//	@Test
+//	public void example11_deleteRequest() {
+//
+//		given().header("x-api-key", API_KEY)
+//
+//				.when().delete("https://reqres.in/api/users/2")
+//
+//				.then().statusCode(204).log().all();
+//	}
 
 	/*
 	 * ===================================================== EXAMPLE 12: EXTRACT
@@ -562,7 +556,7 @@ public class RestAssured_All_Examples {
 	 * 
 	 * It stores: - Status code - Response body - Headers - Cookies - Time
 	 * 
-	 * Beginner focus:
+	 * Focus:
 	 * 
 	 * For now, only understand:
 	 * 
@@ -572,21 +566,19 @@ public class RestAssured_All_Examples {
 	 * 
 	 */
 
-	// @Test
-	// public void example12_extractFullResponse() {
-	//
-	// Response response = given()
-	// .header("x-api-key", API_KEY)
-	//
-	// .when()
-	// .get("https://reqres.in/api/users/2");
-	//
-	// System.out.println("Response Body:");
-	// System.out.println(response.asPrettyString());
-	//
-	// System.out.println("Status Code:");
-	// System.out.println(response.statusCode());
-	// }
+//	@Test
+//	public void example12_extractFullResponse() {
+//
+//		Response response = given().header("x-api-key", API_KEY)
+//
+//				.when().get("https://reqres.in/api/users/2");
+//
+//		System.out.println("Response Body:");
+//		System.out.println(response.asPrettyString());
+//
+//		System.out.println("Status Code:");
+//		System.out.println(response.statusCode());
+//	}
 
 	/*
 	 * ===================================================== EXAMPLE 13: JSONPATH
@@ -624,23 +616,21 @@ public class RestAssured_All_Examples {
 	 * 
 	 */
 
-	// @Test
-	// public void example13_jsonPathExtraction() {
-	//
-	// Response response = given()
-	// .header("x-api-key", API_KEY)
-	//
-	// .when()
-	// .get("https://reqres.in/api/users/2");
-	//
-	// int id = response.jsonPath().getInt("data.id");
-	// String email = response.jsonPath().getString("data.email");
-	// String firstName = response.jsonPath().getString("data.first_name");
-	//
-	// System.out.println("ID: " + id);
-	// System.out.println("Email: " + email);
-	// System.out.println("First Name: " + firstName);
-	// }
+//	@Test
+//	public void example13_jsonPathExtraction() {
+//
+//		Response response = given().header("x-api-key", API_KEY)
+//
+//				.when().get("https://reqres.in/api/users/2");
+//
+//		int id = response.jsonPath().getInt("data.id");
+//		String email = response.jsonPath().getString("data.email");
+//		String firstName = response.jsonPath().getString("data.first_name");
+//
+//		System.out.println("ID: " + id);
+//		System.out.println("Email: " + email);
+//		System.out.println("First Name: " + firstName);
+//	}
 
 	/*
 	 * ===================================================== EXAMPLE 14: EXTRACT
@@ -674,25 +664,197 @@ public class RestAssured_All_Examples {
 	 * understand that APIs often return many records.
 	 * 
 	 */
+//
+//	@Test
+//	public void example14_extractList() {
+//
+//		Response response = given().header("x-api-key", API_KEY).queryParam("page", 2)
+//
+//				.when().get("https://reqres.in/api/users");
+//
+//		List<String> firstNames = response.jsonPath().getList("data.first_name");
+//
+//		System.out.println("All First Names:");
+//		System.out.println(firstNames);
+//
+//		for (String name : firstNames) {
+//			System.out.println(name);
+//		}
+//	}
+//================================
+//	
+
+//	// GoRest Base URL
+//	String baseURL = "https://gorest.co.in/public/v2";
+//
+//	// Generate token from gorest.co.in
+//	String token = "3596f23b6d21d40943c235dbbc38a6a539898b94ba0a3bd770f900c3a081fccb";
+//
+//	@Test
+//	public void userCRUDChaining() {
+//
+//		// ============================================================
+//		// STEP 1: CREATE USER - POST
+//		// ============================================================
+//
+//		// Email must be unique in GoRest
+//		String email = "ashok" + System.currentTimeMillis() + "@example.com";
+//
+//		String requestBody = "{" + "\"name\":\"Ashok Sharma\"," + "\"email\":\"" + email + "\","
+//				+ "\"gender\":\"male\"," + "\"status\":\"active\"" + "}";
+//
+//		Response createResponse = given().header("Authorization", "Bearer " + token).contentType("application/json")
+//				.body(requestBody)
+//
+//				.when().post(baseURL + "/users")
+//
+//				.then().statusCode(201).extract().response();
+//
+//		System.out.println("=================================");
+//		System.out.println("USER CREATED");
+//		System.out.println("=================================");
+//
+//		createResponse.prettyPrint();
+//
+//		// ============================================================
+//		// STEP 2: EXTRACT USER ID
+//		// ============================================================
+//
+//		int userId = createResponse.jsonPath().getInt("id");
+//
+//		System.out.println("Created User ID = " + userId);
+//
+//		// ============================================================
+//		// STEP 3: GET THE SAME USER
+//		// ============================================================
+//
+//		Response getResponse = given().header("Authorization", "Bearer " + token).pathParam("id", userId)
+//
+//				.when().get(baseURL + "/users/{id}")
+//
+//				.then().statusCode(200).body("id", equalTo(userId)).body("name", equalTo("Ashok Sharma")).extract()
+//				.response();
+//
+//		System.out.println("=================================");
+//		System.out.println("USER DETAILS");
+//		System.out.println("=================================");
+//
+//		getResponse.prettyPrint();
+//
+//		// ============================================================
+//		// STEP 4: UPDATE THE SAME USER - PATCH
+//		// ============================================================
+//
+//		String updateBody = "{" + "\"name\":\"Ashok Kumar Sharma\"," + "\"status\":\"inactive\"" + "}";
+//
+//		Response updateResponse = given().header("Authorization", "Bearer " + token).contentType("application/json")
+//				.pathParam("id", userId).body(updateBody)
+//
+//				.when().patch(baseURL + "/users/{id}")
+//
+//				.then().statusCode(200).body("name", equalTo("Ashok Kumar Sharma")).body("status", equalTo("inactive"))
+//				.extract().response();
+//
+//		System.out.println("=================================");
+//		System.out.println("USER UPDATED");
+//		System.out.println("=================================");
+//
+//		updateResponse.prettyPrint();
+//
+//		// ============================================================
+//		// STEP 5: DELETE THE SAME USER
+//		// ============================================================
+//
+//		given().header("Authorization", "Bearer " + token).pathParam("id", userId)
+//
+//				.when().delete(baseURL + "/users/{id}")
+//
+//				.then().statusCode(204);
+//
+//		System.out.println("=================================");
+//		System.out.println("USER DELETED");
+//		System.out.println("User ID = " + userId);
+//		System.out.println("=================================");
+//
+//		// ============================================================
+//		// STEP 6: OPTIONAL - VERIFY USER IS DELETED
+//		// ============================================================
+//
+//		given().header("Authorization", "Bearer " + token).pathParam("id", userId)
+//
+//				.when().get(baseURL + "/users/{id}")
+//
+//				.then().statusCode(404);
+//
+//		System.out.println("Deletion verified successfully.");
+//	}
+
+	// 1) single file upload
+
+	@Test
+	void uploadSingleFile() {
+		File myfile = new File("src/test/resources/Test1.txt");
+
+		given().multiPart("file", myfile).contentType("multipart/form-data")
+
+				.when().post("http://localhost:8081/uploadFile").then().statusCode(200)
+				.body("fileName", equalTo("Test1.txt")).log().body();
+
+	}
+
+	// 2) Multiple files upload
 
 	// @Test
-	// public void example14_extractList() {
-	//
-	// Response response = given()
-	// .header("x-api-key", API_KEY)
-	// .queryParam("page", 2)
-	//
-	// .when()
-	// .get("https://reqres.in/api/users");
-	//
-	// List<String> firstNames = response.jsonPath().getList("data.first_name");
-	//
-	// System.out.println("All First Names:");
-	// System.out.println(firstNames);
-	//
-	// for (String name : firstNames) {
-	// System.out.println(name);
-	// }
-	// }
+	void uploadMultipleFiles() {
+		File myfile1 = new File("src/test/resources/Test1.txt");
+		File myfile2 = new File("src/test/resources/Test2.txt");
+
+		given().multiPart("files", myfile1).multiPart("files", myfile2).contentType("multipart/form-data")
+
+				.when().post("http://localhost:8081/uploadMultipleFiles").then().statusCode(200)
+				.body("[0].fileName", equalTo("Test1.txt")).body("[1].fileName", equalTo("Test2.txt")).log().body();
+
+	}
+
+	@Test
+	void downloadFile() {
+		given().pathParam("filename", "Test1.txt").when().get("http://localhost:8081/downloadFile/{filename}").then()
+				.statusCode(200).log().body();
+
+	}
+
+	@Test
+	void testCookiesInResponse() {
+
+		Response response = given()
+
+				.when().get("https://www.google.com/").then().log().cookies().statusCode(200)
+				// .cookie("AEC","AZ6Zc-XQCdEv0ZJNFHpfDTuM5dGpaRN3fgnnY2gYcn5Zu3tpC7Al7JY3Nw");//
+				// cookie value validation - should fail
+				.cookie("AEC", notNullValue()).extract().response();
+
+		// Extract a specific cookie
+		String cookieValue = response.getCookie("AEC");
+		System.out.println("Value of 'AEC' Cookie: " + cookieValue);
+
+		// Extract all the cookies
+		Map<String, String> allCookies = response.getCookies();
+		System.out.println("All the cookies: " + allCookies);
+
+		// Printing cookies and their values using for loop
+		for (String key : allCookies.keySet()) {
+			System.out.println(key + ": " + allCookies.get(key));
+		}
+
+		// Get detailed information about cookie.
+		Cookie cookie_info = response.getDetailedCookie("AEC");
+
+		System.out.println(cookie_info.hasExpiryDate());
+		System.out.println(cookie_info.getExpiryDate());
+		System.out.println(cookie_info.hasValue());
+		System.out.println(cookie_info.getValue());
+		System.out.println(cookie_info.isSecured());
+
+	}
 
 }
